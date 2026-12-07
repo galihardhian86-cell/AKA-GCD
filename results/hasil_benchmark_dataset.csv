@@ -1,0 +1,3 @@
+Algoritma,Jumlah Data,Waktu Eksekusi (detik)
+GCD Iteratif,100,9.540002793073654e-05
+GCD Rekursif,100,0.00013340002624318004
